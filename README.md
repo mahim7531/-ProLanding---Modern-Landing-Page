@@ -3,7 +3,7 @@
 A modern, responsive, and clean landing page built using HTML5 and CSS3.
 This project is designed for practice, portfolio showcase, and interview preparation.
 
-#### 🌐 Live Preview :
+#### 🌐 Live Preview :https://pro-landing-modern-landing-page.vercel.app/
 
 👉 Add your live demo link here (Netlify / Vercel / GitHub Pages)
 
